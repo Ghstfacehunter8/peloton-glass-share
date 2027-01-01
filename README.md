@@ -1,3 +1,5 @@
+Top-right pill + greeting show first name only or a per-profile nickname from Settings → Profile (blank = first name; Guest greets with no name).
+
 # Peloton Glass (share build) — install instructions for your agent
 
 Peloton Glass is an alternative home screen ("Glass Home") for Peloton Bike
@@ -425,3 +427,14 @@ Tread Lock PIN still work before a workout — keep
 controls). The overlay pill now shows a simple clock (h:mm a) plus
 metrics, and ⌂ Home + ‹ Back sit top-left over other apps, so nothing
 from the hidden bar is lost.
+
+**Order matters — grant install permission BEFORE overscan.** Overscan
+clips the bottom ~72px of every screen, including Android's own
+install-permission ("Allow") and installer confirmation buttons, which
+Glass cannot pad. So: first run one in-app update (Settings → Updates →
+Check → Download & install) and tap **Allow** for "install apps from
+this source" plus the installer confirmation, *then* apply overscan.
+If a button is already off-screen: `adb shell wm overscan reset`,
+grant/confirm, then reapply `adb shell wm overscan 0,0,0,-72`.
+Glass's own Settings/Updates screens carry extra bottom padding
+(120dp) so their content scrolls clear of the clipped strip.

@@ -1,7 +1,7 @@
 {
-  "versionCode": 2,
-  "versionName": "1.0.1",
+  "versionCode": 3,
+  "versionName": "1.0.2",
   "apkUrl": "https://raw.githubusercontent.com/Ghstfacehunter8/peloton-glass-share/main/peloton-glass-share.apk.b64",
-  "notes": "Peloton Glass share 1.0.1: clock in overlay pill; nav-bar overscan hide documented in README",
-  "sha256": "9f2a2682bf94aeb95d444974777223602493c50716056f7d1092502f74971fd1"
+  "notes": "Peloton Glass share 1.0.2: nickname/first-name top-right; OTA signing-cert fix; overscan bottom padding",
+  "sha256": "08b4190a074925b9ee4de97c1f5815085f220c923c2f39d59fe3abfa03f9a069"
 }
