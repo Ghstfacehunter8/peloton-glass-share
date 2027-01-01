@@ -1,0 +1,7 @@
+{
+  "versionCode": 1,
+  "versionName": "1.0.0",
+  "apkUrl": "https://raw.githubusercontent.com/Ghstfacehunter8/peloton-glass-share/main/peloton-glass-share.apk.b64",
+  "sha256": "23d150e5e1b966db108a34c378147dd795c5c7c8be02d5e08cfacd3beeb8d4ba",
+  "notes": "Peloton Glass share build 1.0.0: generic User 1 + Guest profiles, neutral wallpaper, dock streaming, overlay pill with elevation + calories, WHOOP/Oura sign-in, QR photo add, update banner (share channel)."
+}
