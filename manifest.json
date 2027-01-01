@@ -1,7 +1,7 @@
 {
-  "versionCode": 6,
-  "versionName": "1.0.5",
+  "versionCode": 7,
+  "versionName": "1.0.6",
   "apkUrl": "https://raw.githubusercontent.com/Ghstfacehunter8/peloton-glass-share/main/peloton-glass-share.apk.b64",
-  "notes": "Share 1.0.5: Tread Adventure Walk + Bike Road Ride, dock all video apps + Spotify, update check every home resume",
-  "sha256": "7877e5a621b7a209e5ca0a3473a4f62c6c9f56dd899e37bf4176c7f8a24dbde5"
+  "notes": "Share 1.0.6: searchable Settings with nine categories on Bike and Tread, Adventure Walk + Road Ride",
+  "sha256": "b453d87a27d1fd7d3788db6fd12ba8cfd01a021966c2c52f675bd37ab683e681"
 }

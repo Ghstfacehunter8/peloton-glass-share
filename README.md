@@ -1,3 +1,5 @@
+Share 1.0.6: Settings is searchable with nine categories (Bike and Tread), native touch controls, and the current machine shown first.
+
 Top-right pill + greeting show first name only or a per-profile nickname from Settings → Profile (blank = first name; Guest greets with no name).
 
 # Peloton Glass (share build) — install instructions for your agent
