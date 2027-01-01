@@ -1,7 +1,7 @@
 {
-  "versionCode": 4,
-  "versionName": "1.0.3",
+  "versionCode": 5,
+  "versionName": "1.0.4",
   "apkUrl": "https://raw.githubusercontent.com/Ghstfacehunter8/peloton-glass-share/main/peloton-glass-share.apk.b64",
-  "notes": "Peloton Glass share 1.0.3: Bike nav-bar crash fix; overlay restart after update",
-  "sha256": "24d782a2bfa885d3c86e130ef38b08d83f05c1fb8645777501f0637671e95ee0"
+  "notes": "Peloton Glass share 1.0.4: Bike sensor parcel alignment fix + sanity clamps",
+  "sha256": "cd8d4132ebb79f879657c609b0491d15c7386f5ff84f3487e519e11f0c193be4"
 }
