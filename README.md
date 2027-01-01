@@ -441,3 +441,13 @@ If a button is already off-screen: `adb shell wm overscan reset`,
 grant/confirm, then reapply `adb shell wm overscan 0,0,0,-72`.
 Glass's own Settings/Updates screens carry extra bottom padding
 (120dp) so their content scrolls clear of the clipped strip.
+
+## Portuguese word of the day (1.0.8)
+
+Home shows a transparent Portuguese panel on the right, under the
+profile/streak stats (Touring/Daylight; right column on Classic,
+draggable in edit mode): word, pronunciation, meaning, and an
+example sentence in Portuguese and English. 128 curated European
+Portuguese words rotate deterministically by local date, so Bike
+and Tread show the same word each day, offline. Toggle per profile
+in Settings → Home panels → "Portuguese word of the day".

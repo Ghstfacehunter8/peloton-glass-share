@@ -1,7 +1,7 @@
 {
-  "versionCode": 8,
-  "versionName": "1.0.7",
+  "versionCode": 9,
+  "versionName": "1.0.8",
   "apkUrl": "https://raw.githubusercontent.com/Ghstfacehunter8/peloton-glass-share/main/peloton-glass-share.apk.b64",
-  "notes": "Share 1.0.7: live workout/Cinema HR zones, Apple Watch relay, recaps, route progress, Adventure Walk + Road Ride",
-  "sha256": "2a82ea378e4133e8b854db59b7fa042319b1881e4714a38d832e6e3857366874"
+  "notes": "Share 1.0.8: Portuguese word of the day on Home (right panel), 128 words, toggle in Settings > Home panels",
+  "sha256": "6ad02a0f9fa03f86f19a249b5bd004dea7461e2ef0fa3e052a980bc687e31310"
 }
