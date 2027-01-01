@@ -404,3 +404,24 @@ versionCode 1, versionName 1.0.0 for the first share release; bump both
 in `app/src/main/AndroidManifest.xml` (and `app/build.gradle`) for each
 share update, then publish the new `.b64` + `manifest.json` (versionCode,
 versionName, apkUrl, sha256, notes) to the share repo's `main` branch.
+
+## Hide the Peloton bottom nav bar (overscan)
+
+Glass hides its own home nav bar, but other apps (e.g. Max) still show
+Android SystemUI's 72px NavigationBar at the bottom. Verified on the
+regular Tread (PLTN-TTR01) 2027-01-01: push it off-screen with overscan
+over ADB (machine stopped):
+
+    adb shell wm overscan 0,0,0,-72
+
+Revert anytime:
+
+    adb shell wm overscan reset
+
+Notes: overscan may reset on reboot (re-run the command if the bar
+returns). After applying, verify belt speed/incline controls and the
+Tread Lock PIN still work before a workout — keep
+`com.onepeloton.sensorstateindicator` enabled (disabling it kills belt
+controls). The overlay pill now shows a simple clock (h:mm a) plus
+metrics, and ⌂ Home + ‹ Back sit top-left over other apps, so nothing
+from the hidden bar is lost.
