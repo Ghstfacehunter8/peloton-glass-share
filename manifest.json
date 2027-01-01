@@ -1,7 +1,7 @@
 {
-  "versionCode": 9,
-  "versionName": "1.0.8",
+  "versionCode": 10,
+  "versionName": "1.0.9",
   "apkUrl": "https://raw.githubusercontent.com/Ghstfacehunter8/peloton-glass-share/main/peloton-glass-share.apk.b64",
-  "notes": "Share 1.0.8: Portuguese word of the day on Home (right panel), 128 words, toggle in Settings > Home panels",
-  "sha256": "6ad02a0f9fa03f86f19a249b5bd004dea7461e2ef0fa3e052a980bc687e31310"
+  "notes": "Share 1.0.9",
+  "sha256": "381f49cde56a1907fcd2dc8475019d9c706de5ec5e19643904843957547489fa"
 }
