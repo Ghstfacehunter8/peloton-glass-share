@@ -1,7 +1,7 @@
 {
-  "versionCode": 3,
-  "versionName": "1.0.2",
+  "versionCode": 4,
+  "versionName": "1.0.3",
   "apkUrl": "https://raw.githubusercontent.com/Ghstfacehunter8/peloton-glass-share/main/peloton-glass-share.apk.b64",
-  "notes": "Peloton Glass share 1.0.2: nickname/first-name top-right; OTA signing-cert fix; overscan bottom padding",
-  "sha256": "08b4190a074925b9ee4de97c1f5815085f220c923c2f39d59fe3abfa03f9a069"
+  "notes": "Peloton Glass share 1.0.3: Bike nav-bar crash fix; overlay restart after update",
+  "sha256": "24d782a2bfa885d3c86e130ef38b08d83f05c1fb8645777501f0637671e95ee0"
 }
