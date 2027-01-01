@@ -1,7 +1,7 @@
 {
-  "versionCode": 7,
-  "versionName": "1.0.6",
+  "versionCode": 8,
+  "versionName": "1.0.7",
   "apkUrl": "https://raw.githubusercontent.com/Ghstfacehunter8/peloton-glass-share/main/peloton-glass-share.apk.b64",
-  "notes": "Share 1.0.6: searchable Settings with nine categories on Bike and Tread, Adventure Walk + Road Ride",
-  "sha256": "b453d87a27d1fd7d3788db6fd12ba8cfd01a021966c2c52f675bd37ab683e681"
+  "notes": "Share 1.0.7: live workout/Cinema HR zones, Apple Watch relay, recaps, route progress, Adventure Walk + Road Ride",
+  "sha256": "2a82ea378e4133e8b854db59b7fa042319b1881e4714a38d832e6e3857366874"
 }

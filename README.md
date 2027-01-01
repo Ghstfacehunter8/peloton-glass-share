@@ -1,4 +1,4 @@
-Share 1.0.6: Settings is searchable with nine categories (Bike and Tread), native touch controls, and the current machine shown first.
+Share 1.0.7: live workout and Cinema heart-rate zones, Apple Watch HR relay (via phone broadcast app), workout recaps, route progress, personal ghosts/checkpoints and scenery — on Bike and Tread, with Adventure Walk + Road Ride. Settings is searchable with nine categories.
 
 Top-right pill + greeting show first name only or a per-profile nickname from Settings → Profile (blank = first name; Guest greets with no name).
 
