@@ -1,7 +1,7 @@
 {
-  "versionCode": 5,
-  "versionName": "1.0.4",
+  "versionCode": 6,
+  "versionName": "1.0.5",
   "apkUrl": "https://raw.githubusercontent.com/Ghstfacehunter8/peloton-glass-share/main/peloton-glass-share.apk.b64",
-  "notes": "Peloton Glass share 1.0.4: Bike sensor parcel alignment fix + sanity clamps",
-  "sha256": "cd8d4132ebb79f879657c609b0491d15c7386f5ff84f3487e519e11f0c193be4"
+  "notes": "Share 1.0.5: Tread Adventure Walk + Bike Road Ride, dock all video apps + Spotify, update check every home resume",
+  "sha256": "7877e5a621b7a209e5ca0a3473a4f62c6c9f56dd899e37bf4176c7f8a24dbde5"
 }

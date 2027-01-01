@@ -4,8 +4,9 @@ Top-right pill + greeting show first name only or a per-profile nickname from Se
 
 Peloton Glass is an alternative home screen ("Glass Home") for Peloton Bike
 and Tread tablets: a glassy dashboard over a neutral wallpaper, a dock of
-streaming apps (Netflix, Max, YouTube TV, Hulu, Disney+, Prime Video,
-Apple TV, NBA, Spotify — whichever are already installed on the tablet),
+streaming apps (Netflix, Max, YouTube TV, NBA, Hulu, Disney+, Prime Video,
+Apple TV, Spotify, Peloton — whichever are already installed), plus
+**Adventure Walk** game on Tread and **Road Ride** game on Bike,
 per-person profiles with their own stats/layout/pins, and a draggable
 workout-metrics overlay pill (speed, incline/resistance, elevation gain,
 calorie estimate, heart rate) that stays on top of video apps and
